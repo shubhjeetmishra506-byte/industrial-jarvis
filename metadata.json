@@ -1,0 +1,6 @@
+{
+  "name": "Industrial JARVIS",
+  "description": "AI-Based Predictive Maintenance & Factory Telemetry Command System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
